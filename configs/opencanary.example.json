@@ -1,0 +1,7 @@
+{
+  "ftp.enabled": true,
+  "ftp.port": 21,
+  "http.enabled": true,
+  "http.port": 80,
+  "ssh.enabled": false
+}
